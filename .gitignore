@@ -10,9 +10,13 @@ pip-selfcheck.json
 /docs/bin
 /docs/include
 /docs/_build
-/.env
 /.venv
 /docker-compose.yml
 /.idea
-/.vscode
 qemu-arm-static
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
+node_modules
