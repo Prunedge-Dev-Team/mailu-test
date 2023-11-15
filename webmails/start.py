@@ -9,6 +9,8 @@ import hmac
 
 from socrate import conf, system
 
+import utils.transport
+import utils.session
 env = os.environ
 
 system.set_env(['ROUNDCUBE','SNUFFLEUPAGUS'])
